@@ -1,0 +1,29 @@
+{
+  "headers": ["Lead Date", "Full Name", "Email Address", "Phone", "City", "Notes"],
+  "rows": [
+    {
+      "Lead Date": "2026-06-29 10:00",
+      "Full Name": "Rahul Mehta",
+      "Email Address": "rahul.mehta@example.com",
+      "Phone": "+91 9876543210",
+      "City": "Mumbai",
+      "Notes": "Interested in 2BHK follow up next week"
+    },
+    {
+      "Lead Date": "2026-06-29 10:05",
+      "Full Name": "Priyanka K",
+      "Email Address": "priyanka.k@example.com;priyanka.alt@example.com",
+      "Phone": "9876543211",
+      "City": "Pune",
+      "Notes": "Asked for brochure sale closed"
+    },
+    {
+      "Lead Date": "2026-06-29 10:10",
+      "Full Name": "No Contact Lead",
+      "Email Address": "",
+      "Phone": "",
+      "City": "Delhi",
+      "Notes": "Only has a name should be skipped"
+    }
+  ]
+}

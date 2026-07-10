@@ -1,0 +1,4 @@
+{
+  "headers": ["name", "email"],
+  "rows": [{ "name": "John Doe", "email": "john@example.com" }]
+}
