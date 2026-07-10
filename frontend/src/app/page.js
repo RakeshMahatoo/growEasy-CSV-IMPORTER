@@ -3,7 +3,7 @@
 import { useState, useCallback } from "react";
 import { useDropzone } from "react-dropzone";
 
-const API_URL = "http://localhost:8080";
+const API_URL = "https://groweasy-backend-g1nh.onrender.com";
 
 export default function Home() {
   const [stage, setStage] = useState("upload"); // upload -> preview -> extracting -> result
